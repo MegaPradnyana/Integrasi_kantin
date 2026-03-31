@@ -1,0 +1,11 @@
+<?php
+// config.php - JANGAN DIUNGGAH KE GITHUB
+define('DB_HOST', 'localhost');
+define('DB_USER', '');
+define('DB_PASS', '');
+define('DB_NAME', '');
+
+
+define('WA_TOKEN', '');
+define('WA_TARGET', ''); 
+?>
